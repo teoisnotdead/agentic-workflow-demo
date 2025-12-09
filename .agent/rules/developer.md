@@ -6,7 +6,7 @@ trigger: always_on
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router)
-- **UI Library**: React 19
+- **UI Library**: Shadcn/ui
 - **Styling**: Tailwind CSS v4
 - **Language**: TypeScript
 
